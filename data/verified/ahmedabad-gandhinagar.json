@@ -1,0 +1,141 @@
+{
+  "_about": "Hand-checked floor plans across Ahmedabad and Gandhinagar. Rooms recorded as printed (feet-inches or millimetres).",
+  "societies": [
+    {
+      "name": "One Kiara Ethos",
+      "match": ["One Kiara Ethos"],
+      "unit_types": [
+        {
+          "label": "4 BHK 2,207",
+          "bhk": 4,
+          "super_sqft": 2207,
+          "bedrooms": ["3650x5800", "3650x4750", "3650x5230", "3650x4250"],
+          "confidence": "primary",
+          "source": "https://img.staticmb.com/mbimages/project/2026/07/31/Floor-Plan-4-One-Kiara-Ethos-Gandhinagar-5455145_732_1160.jpg",
+          "page": "plan image"
+        }
+      ]
+    },
+    {
+      "name": "Aaloka Parmeshwar",
+      "match": ["Aaloka Parmeshwar"],
+      "unit_types": [
+        {
+          "label": "4 BHK 1,933 carpet",
+          "bhk": 4,
+          "carpet_sqft": 1933,
+          "bedrooms": ["3670x5500", "3650x4270", "4600x3670", "4570x3650"],
+          "confidence": "primary",
+          "source": "https://img.staticmb.com/mbimages/project/2025/06/10/Floor-Plan-1-Aaloka-Parmeshwar-Gandhinagar-5432855_640_405.jpg",
+          "page": "plan image"
+        }
+      ]
+    },
+    {
+      "name": "Satva Sakar Prime",
+      "match": ["Satva Sakar Prime"],
+      "unit_types": [
+        {
+          "label": "3 BHK 1,845",
+          "bhk": 3,
+          "super_sqft": 1845,
+          "bedrooms": ["11'0\"x10'0\"", "11'0\"x14'3\"", "10'0\"x13'6\""],
+          "confidence": "primary",
+          "source": "https://img.staticmb.com/mbimages/project/2024/07/02/Floor-Plan-2-Sakar-Prime-Gandhinagar-5422011_1155_1600.jpg",
+          "page": "plan image"
+        }
+      ]
+    },
+    {
+      "name": "Labh Vardhan",
+      "match": ["Labh Vardhan"],
+      "unit_types": [
+        {
+          "label": "3 BHK 1,845",
+          "bhk": 3,
+          "super_sqft": 1845,
+          "bedrooms": ["10'4\"x13'6\"", "10'0\"x11'0\"", "10'0\"x12'6\""],
+          "confidence": "primary",
+          "source": "https://img.staticmb.com/mbimages/project/2022/06/10/Floor-Plan-3-Labh-Vardhan-Gandhinagar-5332581_1200_1600.jpg",
+          "page": "plan image"
+        }
+      ]
+    },
+    {
+      "name": "Goyal Riviera One",
+      "match": ["Goyal Rivera One", "Goyal Riviera One"],
+      "unit_types": [
+        {
+          "label": "5 BHK 6,111",
+          "bhk": 5,
+          "super_sqft": 6111,
+          "carpet_sqft": 3360,
+          "bedrooms": ["13'11\"x18'11\"", "13'1\"x18'11\"", "20'1\"x14'1\"", "13'0\"x15'3\"", "12'0\"x15'1\""],
+          "confidence": "primary",
+          "source": "https://img.staticmb.com/mbimages/project/2024/06/27/Floor-Plan-7-Goyal-Riviera-One-Ahmedabad-5316695_712_1272.jpg",
+          "page": "plan image"
+        }
+      ]
+    },
+    {
+      "name": "Gala Gardenia",
+      "match": ["Gala Gardenia"],
+      "unit_types": [
+        {
+          "label": "4 BHK 3,200",
+          "bhk": 4,
+          "super_sqft": 3200,
+          "bedrooms": ["14'9\"x10'10\"", "10'10\"x14'8\"", "10'10\"x16'3\"", "10'10\"x14'9\""],
+          "confidence": "primary",
+          "source": "https://img.staticmb.com/mbimages/project/Floor-Plan-27-Gala-Gardenia-Ahmedabad-5028012_700_1200.jpg",
+          "page": "plan image"
+        }
+      ]
+    },
+    {
+      "name": "Goyal Riviera Prestige",
+      "match": ["Goyal Riviera Prestige"],
+      "unit_types": [
+        {
+          "label": "3 BHK 2,395",
+          "bhk": 3,
+          "super_sqft": 2395,
+          "bedrooms": ["12'0\"x16'0\"", "14'0\"x11'0\"", "10'6\"x13'0\""],
+          "confidence": "primary",
+          "source": "https://img.staticmb.com/mbimages/project/2023/01/25/Floor-Plan-19-Riviera-Prestige-Ahmedabad-5391621_1200_1600.jpg",
+          "page": "plan image"
+        }
+      ]
+    },
+    {
+      "name": "Kavisha The Canvas",
+      "match": ["Kavisha The Canvas"],
+      "unit_types": [
+        {
+          "label": "3 BHK 2,200",
+          "bhk": 3,
+          "super_sqft": 2200,
+          "bedrooms": ["14'0\"x11'0\"", "11'0\"x11'0\"", "18'0\"x12'0\""],
+          "confidence": "primary",
+          "source": "https://img.staticmb.com/mbimages/project/2023/12/29/Floor-Plan-14-The-Canvas-Ahmedabad-5325703_1200_1600.jpg",
+          "page": "plan image"
+        }
+      ]
+    },
+    {
+      "name": "Shayona Sarvopari",
+      "match": ["Shayona Sarvopari"],
+      "unit_types": [
+        {
+          "label": "3 BHK 1,944",
+          "bhk": 3,
+          "super_sqft": 1944,
+          "bedrooms": ["10'3\"x13'0\"", "11'0\"x15'0\"", "11'0\"x11'0\""],
+          "confidence": "primary",
+          "source": "https://img.staticmb.com/mbimages/project/2022/05/27/Floor-Plan-2-Shayona-Sarvopari-Ahmedabad-5332431_1200_1600.jpg",
+          "page": "plan image"
+        }
+      ]
+    }
+  ]
+}

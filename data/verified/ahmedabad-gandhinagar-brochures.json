@@ -1,0 +1,1475 @@
+{
+"engine": "Quartz/pdftoppm + macOS Vision OCR",
+"brochures": {
+"s5427183": {
+"url": "https://img.staticmb.com/mbimages/project/1744366834347Siban-Main-Brochure-(1).pdf",
+"status": "no unit plans found",
+"pages": []
+},
+"s5390255": {
+"url": "https://img.staticmb.com/mbimages/project/1674795318572Shilp-Residency-brochure.pdf",
+"status": "read",
+"pages": [
+{
+"page": 10,
+"bhk": null,
+"bedrooms": [
+{
+"label": "BEDROOM",
+"ft": [
+12.0,
+16.0
+]
+}
+]
+},
+{
+"page": 11,
+"bhk": null,
+"bedrooms": [
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+12.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+12.0,
+16.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+11.0,
+15.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+11.0,
+15.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.5,
+13.5
+]
+}
+]
+},
+{
+"page": 12,
+"bhk": 4,
+"bedrooms": [
+{
+"label": "BEDROOM",
+"ft": [
+10.5,
+13.5
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+11.0,
+16.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+11.0,
+14.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+11.0,
+12.0
+]
+}
+]
+},
+{
+"page": 13,
+"bhk": null,
+"bedrooms": [
+{
+"label": "BEDROOM",
+"ft": [
+11.0,
+15.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+12.0,
+16.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.5,
+13.5
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+11.0,
+15.0
+]
+}
+]
+},
+{
+"page": 14,
+"bhk": 4,
+"bedrooms": [
+{
+"label": "BEDROOM",
+"ft": [
+12.0,
+18.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+11.0,
+12.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+11.0,
+16.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+16.0,
+16.0
+]
+}
+]
+}
+]
+},
+"s5042230": {
+"url": "https://img.staticmb.com/mbimages/project/1403854001198Brochure.pdf",
+"status": "error",
+"error": "download failed (35)"
+},
+"s5324531": {
+"url": "https://img.staticmb.com/mbimages/project/1665557317990INDRAPRASTH-SHIVANTA-FINAL.pdf",
+"status": "read",
+"pages": [
+{
+"page": 14,
+"bhk": 4,
+"bedrooms": [
+{
+"label": "BEDROOM",
+"ft": [
+10.5,
+13.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+11.0,
+17.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+11.0,
+17.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+11.0,
+16.25
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+11.0,
+13.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+13.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+16.25
+]
+}
+]
+}
+]
+},
+"s5358067": {
+"url": "https://img.staticmb.com/mbimages/project/1674811205299Shilp-Seren-Brochure.pdf",
+"status": "read",
+"pages": [
+{
+"page": 12,
+"bhk": null,
+"bedrooms": [
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+10.5
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+13.5
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+12.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+13.5
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+12.0
+]
+}
+]
+},
+{
+"page": 13,
+"bhk": 2,
+"bedrooms": [
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+15.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+10.5
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+10.5
+]
+}
+]
+},
+{
+"page": 14,
+"bhk": null,
+"bedrooms": [
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+10.5
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+13.5
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+10.5
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+16.0
+]
+}
+]
+},
+{
+"page": 15,
+"bhk": null,
+"bedrooms": [
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+10.5
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+16.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+10.5
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+16.0
+]
+}
+]
+},
+{
+"page": 16,
+"bhk": null,
+"bedrooms": [
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+10.5
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+16.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+12.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+10.5
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+13.5
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+12.0
+]
+}
+]
+},
+{
+"page": 17,
+"bhk": null,
+"bedrooms": [
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+16.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+12.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+10.5
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+10.5
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+12.0
+]
+}
+]
+},
+{
+"page": 18,
+"bhk": null,
+"bedrooms": [
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+10.5
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+13.5
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+12.0
+]
+}
+]
+}
+]
+},
+"s5319609": {
+"url": "https://img.staticmb.com/mbimages/project/1742544448621brochure_green_gold_compressed-(1).pdf",
+"status": "error",
+"error": "download failed (35)"
+},
+"s5131635": {
+"url": "https://img.staticmb.com/mbimages/project/1594105510716sky.pdf",
+"status": "read",
+"pages": [
+{
+"page": 13,
+"bhk": null,
+"bedrooms": [
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+11.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+13.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+10.0
+]
+}
+]
+},
+{
+"page": 14,
+"bhk": null,
+"bedrooms": [
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+12.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+13.0
+]
+},
+{
+"label": "BEDROOM|",
+"ft": [
+10.0,
+10.0
+]
+}
+]
+},
+{
+"page": 15,
+"bhk": null,
+"bedrooms": [
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+13.0
+]
+},
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+10.0
+]
+}
+]
+}
+]
+},
+"s5325703": {
+"url": "https://img.staticmb.com/mbimages/project/1703852884983BROCHURE_THE-CANVAS_10.pdf",
+"status": "not a pdf"
+},
+"s5226195": {
+"url": "https://img.staticmb.com/mbimages/project/1610290728509bb.pdf",
+"status": "error",
+"error": "download failed (35)"
+},
+"s5105593": {
+"url": "https://img.staticmb.com/mbimages/project/1508226280282b.pdf",
+"status": "error",
+"error": "download failed (35)"
+},
+"s5228623": {
+"url": "https://img.staticmb.com/mbimages/project/1639040347338Sun-Atmosphere-Brochure.pdf",
+"status": "error",
+"error": "download failed (35)"
+},
+"s5415981": {
+"url": "https://img.staticmb.com/mbimages/project/1782891856974Super-Shaligram-_E-Brochure_11zon.pdf",
+"status": "error",
+"error": "download failed (35)"
+},
+"s5189320": {
+"url": "https://img.staticmb.com/mbimages/project/17018359881325189320.pdf",
+"status": "read",
+"pages": [
+{
+"page": 33,
+"bhk": 4,
+"bedrooms": [
+{
+"label": "BEDROOM-02",
+"ft": [
+12.0,
+14.0
+]
+},
+{
+"label": "BEDROOM-03",
+"ft": [
+13.167,
+15.5
+]
+},
+{
+"label": "BEDROOM-04",
+"ft": [
+13.583,
+15.5
+]
+}
+]
+}
+]
+},
+"s5333003": {
+"url": "https://img.staticmb.com/mbimages/project/1656588846086bb.pdf",
+"status": "error",
+"error": "download failed (35)"
+},
+"s5072399": {
+"url": "https://img.staticmb.com/mbimages/project/16786964375685072399--Brochure-pdf.pdf",
+"status": "error",
+"error": "download failed (35)"
+},
+"s5326535": {
+"url": "https://img.staticmb.com/mbimages/project/1653452511940Riviera_Aspire_brochure.pdf",
+"status": "read",
+"pages": [
+{
+"page": 14,
+"bhk": 4,
+"bedrooms": [
+{
+"label": "G.BEDROOM - 1",
+"ft": [
+11.083,
+12.0
+]
+},
+{
+"label": "BED ROOM-02",
+"ft": [
+11.0,
+14.583
+]
+},
+{
+"label": "M.BED ROOM-03",
+"ft": [
+12.0,
+17.0
+]
+},
+{
+"label": "BED ROOM-04",
+"ft": [
+12.0,
+14.083
+]
+}
+]
+},
+{
+"page": 16,
+"bhk": 5,
+"bedrooms": [
+{
+"label": "BED ROOM-01",
+"ft": [
+11.0,
+14.583
+]
+},
+{
+"label": "M.BED ROOM-02",
+"ft": [
+12.0,
+17.0
+]
+},
+{
+"label": "BED ROOM-03",
+"ft": [
+12.0,
+14.083
+]
+},
+{
+"label": "BEDROOM - 04",
+"ft": [
+13.167,
+15.5
+]
+},
+{
+"label": "BEDROOM - 05",
+"ft": [
+13.583,
+15.5
+]
+}
+]
+},
+{
+"page": 17,
+"bhk": null,
+"bedrooms": [
+{
+"label": "G.BED ROOM-01",
+"ft": [
+11.083,
+12.0
+]
+},
+{
+"label": "M.BED ROOM-02",
+"ft": [
+12.75,
+17.0
+]
+},
+{
+"label": "BED ROOM-03",
+"ft": [
+12.0,
+14.0
+]
+}
+]
+},
+{
+"page": 19,
+"bhk": 4,
+"bedrooms": [
+{
+"label": "M.BED ROOM-01",
+"ft": [
+12.083,
+17.0
+]
+},
+{
+"label": "BED ROOM-02",
+"ft": [
+12.0,
+14.0
+]
+},
+{
+"label": "BEDROOM - 03",
+"ft": [
+13.167,
+15.5
+]
+},
+{
+"label": "BEDROOM - 04",
+"ft": [
+13.583,
+15.5
+]
+}
+]
+},
+{
+"page": 20,
+"bhk": null,
+"bedrooms": [
+{
+"label": "G. BED ROOM-0",
+"ft": [
+11.083,
+12.0
+]
+},
+{
+"label": "M.BED ROOM-02",
+"ft": [
+12.083,
+17.0
+]
+},
+{
+"label": "BED ROOM-03",
+"ft": [
+12.0,
+14.583
+]
+}
+]
+},
+{
+"page": 21,
+"bhk": 4,
+"bedrooms": [
+{
+"label": "M.BED ROOM-01",
+"ft": [
+12.083,
+17.0
+]
+},
+{
+"label": "BED ROOM-02",
+"ft": [
+12.0,
+14.583
+]
+},
+{
+"label": "BEDROOM - 03",
+"ft": [
+13.167,
+15.5
+]
+},
+{
+"label": "BEDROOM - 04",
+"ft": [
+13.583,
+15.5
+]
+}
+]
+}
+]
+},
+"s5129585": {
+"url": "https://img.staticmb.com/mbimages/project/1580198123157brochure-(1).pdf",
+"status": "read",
+"pages": [
+{
+"page": 10,
+"bhk": 3,
+"bedrooms": [
+{
+"label": "BED-ROOM-1",
+"ft": [
+10.083,
+12.0
+]
+},
+{
+"label": "BED-ROOM-2 (MASTER)",
+"ft": [
+11.917,
+16.0
+]
+},
+{
+"label": "BED-ROOM-3",
+"ft": [
+10.417,
+14.083
+]
+}
+]
+},
+{
+"page": 11,
+"bhk": 4,
+"bedrooms": [
+{
+"label": "BED-ROOM-1",
+"ft": [
+11.917,
+12.083
+]
+},
+{
+"label": "BED-ROOM-2",
+"ft": [
+10.5,
+12.25
+]
+},
+{
+"label": "BED-ROOM-3 (MASTER)",
+"ft": [
+11.917,
+17.0
+]
+},
+{
+"label": "BED-ROOM-4",
+"ft": [
+10.917,
+14.417
+]
+}
+]
+},
+{
+"page": 13,
+"bhk": 4,
+"bedrooms": [
+{
+"label": "BED-ROOM-1",
+"ft": [
+10.083,
+12.0
+]
+},
+{
+"label": "BED-ROOM-2 (MASTER)",
+"ft": [
+11.917,
+16.0
+]
+},
+{
+"label": "BED-ROOM-3",
+"ft": [
+10.417,
+14.083
+]
+},
+{
+"label": "BED ROOM-4",
+"ft": [
+11.917,
+20.417
+]
+}
+]
+},
+{
+"page": 15,
+"bhk": 5,
+"bedrooms": [
+{
+"label": "BED-ROOM-1",
+"ft": [
+11.917,
+12.083
+]
+},
+{
+"label": "BED-ROOM-2",
+"ft": [
+10.5,
+12.25
+]
+},
+{
+"label": "BED-ROOM-3 (MASTER)",
+"ft": [
+11.917,
+17.0
+]
+},
+{
+"label": "BED-ROOM-4",
+"ft": [
+10.917,
+14.417
+]
+},
+{
+"label": "BED ROOM-5",
+"ft": [
+12.333,
+17.667
+]
+}
+]
+}
+]
+},
+"s5419013": {
+"url": "https://img.staticmb.com/mbimages/project/1720180007552Anamika-High-Point-Brochure.pdf",
+"status": "not a pdf"
+},
+"s5386997": {
+"url": "https://img.staticmb.com/mbimages/project/1670918678474bb.pdf",
+"status": "read",
+"pages": [
+{
+"page": 17,
+"bhk": 4,
+"bedrooms": [
+{
+"label": "BED ROOM-01",
+"ft": [
+12.0,
+13.0
+]
+},
+{
+"label": "M.BED ROOM-02",
+"ft": [
+12.0,
+21.0
+]
+},
+{
+"label": "BED ROOM-04",
+"ft": [
+12.167,
+15.667
+]
+}
+]
+},
+{
+"page": 18,
+"bhk": 5,
+"bedrooms": [
+{
+"label": "M.BEDROOM-01",
+"ft": [
+12.0,
+22.0
+]
+},
+{
+"label": "BEDROOM-02",
+"ft": [
+12.167,
+15.667
+]
+},
+{
+"label": "M.BEDROOM-03",
+"ft": [
+12.0,
+22.0
+]
+},
+{
+"label": "M.BEDROOM-04",
+"ft": [
+12.167,
+22.0
+]
+},
+{
+"label": "BEDROOM-05",
+"ft": [
+12.0,
+13.0
+]
+}
+]
+},
+{
+"page": 20,
+"bhk": 5,
+"bedrooms": [
+{
+"label": "M.BEDROOM-01",
+"ft": [
+12.0,
+22.0
+]
+},
+{
+"label": "BEDROOM-02",
+"ft": [
+12.167,
+15.667
+]
+}
+]
+},
+{
+"page": 21,
+"bhk": 5,
+"bedrooms": [
+{
+"label": "M.BEDROOM-03",
+"ft": [
+12.0,
+22.0
+]
+},
+{
+"label": "M.BEDROOM-04",
+"ft": [
+12.167,
+22.0
+]
+},
+{
+"label": "BEDROOM-05",
+"ft": [
+12.0,
+13.0
+]
+}
+]
+},
+{
+"page": 22,
+"bhk": 5,
+"bedrooms": [
+{
+"label": "BED ROOM-01",
+"ft": [
+12.0,
+14.0
+]
+},
+{
+"label": "M.BED ROOM-02",
+"ft": [
+12.0,
+20.833
+]
+},
+{
+"label": "M.BED ROOM-03",
+"ft": [
+12.333,
+19.0
+]
+},
+{
+"label": "BED ROOM-04",
+"ft": [
+12.0,
+17.083
+]
+},
+{
+"label": "BED ROOM-05",
+"ft": [
+12.0,
+15.0
+]
+}
+]
+},
+{
+"page": 23,
+"bhk": 5,
+"bedrooms": [
+{
+"label": "M.BED ROOM-02",
+"ft": [
+13.0,
+20.667
+]
+},
+{
+"label": "BEDROOM-01",
+"ft": [
+12.0,
+20.833
+]
+},
+{
+"label": "BEDROOM-03",
+"ft": [
+12.0,
+20.833
+]
+},
+{
+"label": "M.BED ROOM-04",
+"ft": [
+12.333,
+22.0
+]
+}
+]
+},
+{
+"page": 24,
+"bhk": 5,
+"bedrooms": [
+{
+"label": "BEDROOM-01",
+"ft": [
+12.0,
+20.833
+]
+},
+{
+"label": "M.BED ROOM-02",
+"ft": [
+12.333,
+22.0
+]
+}
+]
+},
+{
+"page": 25,
+"bhk": 5,
+"bedrooms": [
+{
+"label": "BEDROOM-03",
+"ft": [
+12.0,
+20.833
+]
+},
+{
+"label": "M.BED ROOM-04",
+"ft": [
+12.333,
+22.0
+]
+},
+{
+"label": "BEDROOM-05",
+"ft": [
+12.0,
+14.0
+]
+}
+]
+}
+]
+},
+"s5415125": {
+"url": "https://img.staticmb.com/mbimages/project/1689074793579MARUTI-360-RERA-BROCHURE_INQ2.pdf",
+"status": "error",
+"error": "download failed (35)"
+},
+"s5119519": {
+"url": "https://img.staticmb.com/mbimages/project/1625816914821Green-Glades-Brochure-A4.pdf",
+"status": "error",
+"error": "download failed (35)"
+},
+"s5391621": {
+"url": "https://img.staticmb.com/mbimages/project/1674643814291brochure_02-(1).pdf",
+"status": "read",
+"pages": [
+{
+"page": 17,
+"bhk": 4,
+"bedrooms": [
+{
+"label": "BED ROOM",
+"ft": [
+12.0,
+19.917
+]
+},
+{
+"label": "BED ROOM",
+"ft": [
+11.0,
+14.583
+]
+},
+{
+"label": "BED ROOM",
+"ft": [
+11.0,
+13.0
+]
+}
+]
+},
+{
+"page": 18,
+"bhk": 5,
+"bedrooms": [
+{
+"label": "BED ROOM",
+"ft": [
+8.417,
+13.917
+]
+},
+{
+"label": "BED ROOM",
+"ft": [
+14.417,
+16.25
+]
+}
+]
+},
+{
+"page": 19,
+"bhk": 3,
+"bedrooms": [
+{
+"label": "M. BED ROOM",
+"ft": [
+12.0,
+18.083
+]
+},
+{
+"label": "BED ROOM",
+"ft": [
+11.0,
+14.0
+]
+},
+{
+"label": "BED ROOM",
+"ft": [
+10.5,
+13.0
+]
+}
+]
+},
+{
+"page": 20,
+"bhk": 4,
+"bedrooms": [
+{
+"label": "M. BED ROOM",
+"ft": [
+12.0,
+18.083
+]
+},
+{
+"label": "BED ROOM",
+"ft": [
+11.0,
+14.0
+]
+},
+{
+"label": "BED ROOM",
+"ft": [
+11.083,
+16.0
+]
+}
+]
+}
+]
+},
+"s5421031": {
+"url": "https://img.staticmb.com/mbimages/project/1715951454126OEUVRE_ICONIC_Broucher.pdf",
+"status": "error",
+"error": "download failed (35)"
+},
+"s5116927": {
+"url": "https://img.staticmb.com/mbimages/project/1532604369069brochure.pdf",
+"status": "read",
+"pages": [
+{
+"page": 11,
+"bhk": null,
+"bedrooms": [
+{
+"label": "BEDROOM-01",
+"ft": [
+10.0,
+10.0
+]
+},
+{
+"label": "BEDROOM-01",
+"ft": [
+10.0,
+10.0
+]
+},
+{
+"label": "BEDROOM-03",
+"ft": [
+10.0,
+11.0
+]
+},
+{
+"label": "BEDROOM-03",
+"ft": [
+10.0,
+11.0
+]
+}
+]
+},
+{
+"page": 13,
+"bhk": null,
+"bedrooms": [
+{
+"label": "BEDROOM-01",
+"ft": [
+10.0,
+10.0
+]
+},
+{
+"label": "BEDROOM-01",
+"ft": [
+10.0,
+10.0
+]
+},
+{
+"label": "BEDROOM-03",
+"ft": [
+10.0,
+11.0
+]
+},
+{
+"label": "BEDROOM-02",
+"ft": [
+10.0,
+13.0
+]
+},
+{
+"label": "BEDROOM-03",
+"ft": [
+10.0,
+11.0
+]
+}
+]
+}
+]
+},
+"s5022132": {
+"url": "https://img.staticmb.com/mbimages/project/1576741291404brochure-new.pdf",
+"status": "read",
+"pages": [
+{
+"page": 39,
+"bhk": 5,
+"bedrooms": [
+{
+"label": "KIDS ROOM",
+"ft": [
+8.417,
+10.0
+]
+}
+]
+},
+{
+"page": 40,
+"bhk": 2,
+"bedrooms": [
+{
+"label": "M.BED ROOM",
+"ft": [
+10.499,
+10.991
+]
+}
+]
+}
+]
+}
+}
+}

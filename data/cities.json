@@ -1,0 +1,19 @@
+{
+  "ahmedabad-gandhinagar": {
+    "name": "Ahmedabad-Gandhinagar",
+    "magicbricks": ["ahmedabad", "under-construction-projects-in-gandhinagar"],
+    "bbox": [22.7, 72.2, 23.45, 72.95],
+    "center": [72.58, 23.10],
+    "zoom": 10.6,
+    "coverage_note": "Covers the connected Ahmedabad (AUDA), Gandhinagar (GUDA), and GIFT City corridor.",
+    "rera_authority": "GujRERA",
+    "sources": [
+      "Magicbricks project pages",
+      "OpenStreetMap contributors (ODbL map data)",
+      "Gujarat RERA (official project registrations)",
+      "Builder brochures"
+    ],
+    "listing_sources": ["Magicbricks"],
+    "listing_data_status": "Magicbricks project pages for Ahmedabad and Gandhinagar."
+  }
+}
